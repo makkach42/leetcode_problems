@@ -1,8 +1,9 @@
 class Solution:
     def kidsWithCandies(self, candies: list[int], extraCandies: int) -> list[bool]:
         pos = []
-        for i in range(len(candies)):
-            if candies[i] + extraCandies >= max(candies):
+        max_candies = max(candies)
+        for i in candies:
+            if i + extraCandies >= max_candies:
                 pos.append(True)
             else:
                 pos.append(False)
