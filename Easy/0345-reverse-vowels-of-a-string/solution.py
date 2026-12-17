@@ -3,8 +3,8 @@ class Solution:
         vowels = ['a', 'i', 'u', 'e', 'o']
         vowels_upper = ['A', 'I', 'U', 'E', 'O']
         positions = []
-        for i in range(len(s)):
-            if s[i] in vowels or s[i] in vowels_upper:
+        for i, letter in enumerate(s):
+            if letter in vowels or letter in vowels_upper:
                 positions.append(i)
         
         length = len(positions)
