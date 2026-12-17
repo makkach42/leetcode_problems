@@ -1,4 +1,4 @@
-# DSA Practice
+# LeetCode practice
 
 My solutions to LeetCode problems.
 
