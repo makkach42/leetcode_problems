@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 5 | 4 | 0 | 9 |
+| 6 | 4 | 0 | 10 |
 <!-- stats:end -->
 
 ## Problems
@@ -15,6 +15,7 @@ My solutions to LeetCode problems.
 |---|---|---|---|---|
 | 0151 | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | Medium | Two Pointers, String | [Python3](Medium/0151-reverse-words-in-a-string/solution.py) |
 | 0238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Array, Prefix Sum | [Python3](Medium/0238-product-of-array-except-self/solution.py) |
+| 0283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Array, Two Pointers | [Python3](Easy/0283-move-zeroes/solution.py) |
 | 0334 | [Increasing Triplet Subsequence](https://leetcode.com/problems/increasing-triplet-subsequence/) | Medium | Array, Greedy, Longest Increasing Subsequence | [Python3](Medium/0334-increasing-triplet-subsequence/solution.py) |
 | 0345 | [Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/) | Easy | Two Pointers, String | [Python3](Easy/0345-reverse-vowels-of-a-string/solution.py) |
 | 0443 | [String Compression](https://leetcode.com/problems/string-compression/) | Medium | Two Pointers, String | [Python3](Medium/0443-string-compression/solution.py) |
