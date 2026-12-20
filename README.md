@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 6 | 4 | 0 | 10 |
+| 7 | 4 | 0 | 11 |
 <!-- stats:end -->
 
 ## Problems
@@ -18,6 +18,7 @@ My solutions to LeetCode problems.
 | 0283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Array, Two Pointers | [Python3](Easy/0283-move-zeroes/solution.py) |
 | 0334 | [Increasing Triplet Subsequence](https://leetcode.com/problems/increasing-triplet-subsequence/) | Medium | Array, Greedy, Longest Increasing Subsequence | [Python3](Medium/0334-increasing-triplet-subsequence/solution.py) |
 | 0345 | [Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/) | Easy | Two Pointers, String | [Python3](Easy/0345-reverse-vowels-of-a-string/solution.py) |
+| 0392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | Two Pointers, String, Dynamic Programming | [Python3](Easy/0392-is-subsequence/solution.py) |
 | 0443 | [String Compression](https://leetcode.com/problems/string-compression/) | Medium | Two Pointers, String | [Python3](Medium/0443-string-compression/solution.py) |
 | 0605 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | Easy | Array, Greedy | [Python3](Easy/0605-can-place-flowers/solution.py) |
 | 1071 | [Greatest Common Divisor of Strings](https://leetcode.com/problems/greatest-common-divisor-of-strings/) | Easy | Math, String, Euclidean Algorithm, Greatest Common Divisor | [Python3](Easy/1071-greatest-common-divisor-of-strings/solution.py) |
