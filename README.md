@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 7 | 6 | 0 | 13 |
+| 8 | 6 | 0 | 14 |
 <!-- stats:end -->
 
 ## Problems
@@ -22,6 +22,7 @@ My solutions to LeetCode problems.
 | 0392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | Two Pointers, String, Dynamic Programming | [Python3](Easy/0392-is-subsequence/solution.py) |
 | 0443 | [String Compression](https://leetcode.com/problems/string-compression/) | Medium | Two Pointers, String | [Python3](Medium/0443-string-compression/solution.py) |
 | 0605 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | Easy | Array, Greedy | [Python3](Easy/0605-can-place-flowers/solution.py) |
+| 0643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | Array, Sliding Window | [Python3](Easy/0643-maximum-average-subarray-i/solution.py) |
 | 1071 | [Greatest Common Divisor of Strings](https://leetcode.com/problems/greatest-common-divisor-of-strings/) | Easy | Math, String, Euclidean Algorithm, Greatest Common Divisor | [Python3](Easy/1071-greatest-common-divisor-of-strings/solution.py) |
 | 1431 | [Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/) | Easy | Array | [Python3](Easy/1431-kids-with-the-greatest-number-of-candies/solution.py) |
 | 1679 | [Max Number of K-Sum Pairs](https://leetcode.com/problems/max-number-of-k-sum-pairs/) | Medium | Array, Hash Table, Two Pointers, Sorting | [Python3](Medium/1679-max-number-of-k-sum-pairs/solution.py) |
