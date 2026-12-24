@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 9 | 9 | 0 | 18 |
+| 10 | 9 | 0 | 19 |
 <!-- stats:end -->
 
 ## Problems
@@ -23,6 +23,7 @@ My solutions to LeetCode problems.
 | 0443 | [String Compression](https://leetcode.com/problems/string-compression/) | Medium | Two Pointers, String | [Python3](Medium/0443-string-compression/solution.py) |
 | 0605 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | Easy | Array, Greedy | [Python3](Easy/0605-can-place-flowers/solution.py) |
 | 0643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | Array, Sliding Window | [Python3](Easy/0643-maximum-average-subarray-i/solution.py) |
+| 0724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Array, Prefix Sum | [Python3](Easy/0724-find-pivot-index/solution.py) |
 | 1004 | [Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | Medium | Array, Binary Search, Sliding Window, Prefix Sum | [Python3](Medium/1004-max-consecutive-ones-iii/solution.py) |
 | 1071 | [Greatest Common Divisor of Strings](https://leetcode.com/problems/greatest-common-divisor-of-strings/) | Easy | Math, String, Euclidean Algorithm, Greatest Common Divisor | [Python3](Easy/1071-greatest-common-divisor-of-strings/solution.py) |
 | 1431 | [Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/) | Easy | Array | [Python3](Easy/1431-kids-with-the-greatest-number-of-candies/solution.py) |
