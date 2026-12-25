@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 10 | 9 | 0 | 19 |
+| 11 | 9 | 0 | 20 |
 <!-- stats:end -->
 
 ## Problems
@@ -32,4 +32,5 @@ My solutions to LeetCode problems.
 | 1679 | [Max Number of K-Sum Pairs](https://leetcode.com/problems/max-number-of-k-sum-pairs/) | Medium | Array, Hash Table, Two Pointers, Sorting | [Python3](Medium/1679-max-number-of-k-sum-pairs/solution.py) |
 | 1732 | [Find the Highest Altitude](https://leetcode.com/problems/find-the-highest-altitude/) | Easy | Array, Prefix Sum | [Python3](Easy/1732-find-the-highest-altitude/solution.py) |
 | 1768 | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | Easy | Two Pointers, String | [Python3](Easy/1768-merge-strings-alternately/solution.py) |
+| 2215 | [Find the Difference of Two Arrays](https://leetcode.com/problems/find-the-difference-of-two-arrays/) | Easy | Array, Hash Table | [Python3](Easy/2215-find-the-difference-of-two-arrays/solution.py) |
 <!-- problems:end -->
