@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 11 | 9 | 0 | 20 |
+| 12 | 9 | 0 | 21 |
 <!-- stats:end -->
 
 ## Problems
@@ -26,6 +26,7 @@ My solutions to LeetCode problems.
 | 0724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Array, Prefix Sum | [Python3](Easy/0724-find-pivot-index/solution.py) |
 | 1004 | [Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | Medium | Array, Binary Search, Sliding Window, Prefix Sum | [Python3](Medium/1004-max-consecutive-ones-iii/solution.py) |
 | 1071 | [Greatest Common Divisor of Strings](https://leetcode.com/problems/greatest-common-divisor-of-strings/) | Easy | Math, String, Euclidean Algorithm, Greatest Common Divisor | [Python3](Easy/1071-greatest-common-divisor-of-strings/solution.py) |
+| 1207 | [Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences/) | Easy | Array, Hash Table | [Python3](Easy/1207-unique-number-of-occurrences/solution.py) |
 | 1431 | [Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/) | Easy | Array | [Python3](Easy/1431-kids-with-the-greatest-number-of-candies/solution.py) |
 | 1456 | [Maximum Number of Vowels in a Substring of Given Length](https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium | String, Sliding Window | [Python3](Medium/1456-maximum-number-of-vowels-in-a-substring-of-given-length/solution.py) |
 | 1493 | [Longest Subarray of 1's After Deleting One Element](https://leetcode.com/problems/longest-subarray-of-1s-after-deleting-one-element/) | Medium | Array, Dynamic Programming, Sliding Window | [Python3](Medium/1493-longest-subarray-of-1s-after-deleting-one-element/solution.py) |
